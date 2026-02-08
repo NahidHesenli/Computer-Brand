@@ -1,0 +1,6 @@
+@ComputerBrand_HostAddress = http://localhost:5294
+
+GET {{ComputerBrand_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
